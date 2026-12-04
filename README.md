@@ -1,62 +1,52 @@
-# 💰 Python Expense Tracker
+# Hi, I'm Gopikrishna! 👋
 
-A beginner-friendly **Expense Tracker application** developed using Python. It helps users manage daily expenses, calculate spending, search transactions, and view monthly summaries.
+### Aspiring AI & Machine Learning Engineer | Python Developer
 
-## 🚀 Features
+🎓 B.Tech Student – Artificial Intelligence and Machine Learning
 
-- ➕ Add new expenses
-- 📋 View all expenses
-- 💵 Calculate total expenses
-- 🔍 Search expenses by name or category
-- 📅 Generate monthly expense summaries
-- 🗑️ Delete expenses
-- 💾 Store expense records using JSON
+I'm passionate about learning Python, Artificial Intelligence, Machine Learning, and building practical projects.
 
-## 🛠️ Technologies Used
+## 🚀 About Me
 
-- Python
-- JSON
-- File Handling
-- Git & GitHub
+- 🌱 Currently learning Artificial Intelligence and Machine Learning
+- 💻 Interested in Python Development
+- 🤖 Exploring Machine Learning and Data Science
+- 🔨 Building real-world Python projects
+- 🎯 Working towards becoming an AIML Engineer
 
-## ▶️ How to Run
+## 🛠️ Technical Skills
 
-**Step 1:** Clone the repository.
+- **Programming:** Python
+- **Core Concepts:** OOP, Data Structures
+- **Web Technologies:** HTML, CSS, JavaScript
+- **Tools:** Git, GitHub, VS Code
+- **Currently Learning:** Machine Learning, AI
 
-```bash
-git clone https://github.com/Gopikrishna-137/Expense-Tracker.git
-```
+## 📂 My Projects
 
-**Step 2:** Open the project folder.
+### 1. Python Expense Tracker
+A Python application to manage daily expenses.
 
-```bash
-cd Expense-Tracker
-```
+- Add and delete expenses
+- Search expenses
+- Calculate total spending
+- Monthly summaries
+- JSON data storage
 
-**Step 3:** Run the application.
+🔗 [View Expense Tracker](https://github.com/Gopikrishna-137/Expense-Tracker)
 
-```bash
-python main.py
-```
+## 📈 Current Goals
 
-## 📁 Project Structure
+- Improve Python programming skills
+- Learn Machine Learning
+- Build AI/ML projects
+- Practice problem-solving
+- Prepare for technical placements
 
-```text
-Expense-Tracker/
-│
-├── main.py
-├── README.md
-└── .gitignore
-```
+## 🌐 Connect With Me
 
-## 👨‍💻 Developer
-
-**Gopikrishna**
-
-Aspiring AIML Engineer
-
-GitHub: [Gopikrishna-137](https://github.com/Gopikrishna-137)
+- GitHub: [Gopikrishna-137](https://github.com/Gopikrishna-137)
 
 ---
 
-⭐ If you find this project useful, feel free to explore it!
+⭐ Thanks for visiting my profile!
