@@ -6,7 +6,6 @@ from datetime import datetime
 FILE_NAME = "expenses.json"
 
 
-# 1. Load expenses
 def load_expenses():
     if os.path.exists(FILE_NAME):
         with open(FILE_NAME, "r") as file:
@@ -17,13 +16,11 @@ def load_expenses():
     return []
 
 
-# 2. Save expenses
 def save_expenses(expenses):
     with open(FILE_NAME, "w") as file:
         json.dump(expenses, file, indent=4)
 
 
-# 3. Add expense
 def add_expense(expenses):
     title = input("Enter expense name: ")
 
@@ -48,11 +45,9 @@ def add_expense(expenses):
 
     expenses.append(expense)
     save_expenses(expenses)
-
     print("Expense added successfully!")
 
 
-# 4. View expenses
 def view_expenses(expenses):
     if not expenses:
         print("No expenses found!")
@@ -69,22 +64,18 @@ def view_expenses(expenses):
         )
 
 
-# 5. Calculate total
 def total_expenses(expenses):
     total = sum(expense["amount"] for expense in expenses)
     print(f"Total Expenses: Rs.{total:.2f}")
 
 
-# 6. Search by name or category
 def search_expense(expenses):
     keyword = input("Enter name or category: ").lower()
-
     found = False
 
     for expense in expenses:
         if (keyword in expense["title"].lower() or
                 keyword in expense["category"].lower()):
-
             print(expense)
             found = True
 
@@ -92,7 +83,6 @@ def search_expense(expenses):
         print("Expense not found!")
 
 
-# 7. Monthly summary
 def monthly_summary(expenses):
     month = input("Enter month (YYYY-MM): ")
 
@@ -111,7 +101,6 @@ def monthly_summary(expenses):
     print(f"Total expenses for {month}: Rs.{total:.2f}")
 
 
-# 8. Delete expense
 def delete_expense(expenses):
     view_expenses(expenses)
 
@@ -124,9 +113,7 @@ def delete_expense(expenses):
         if 1 <= number <= len(expenses):
             deleted = expenses.pop(number - 1)
             save_expenses(expenses)
-
             print(deleted["title"], "deleted successfully!")
-
         else:
             print("Invalid expense number!")
 
@@ -134,7 +121,6 @@ def delete_expense(expenses):
         print("Please enter a valid number!")
 
 
-# Main program
 def main():
     expenses = load_expenses()
 
@@ -152,26 +138,19 @@ def main():
 
         if choice == "1":
             add_expense(expenses)
-
         elif choice == "2":
             view_expenses(expenses)
-
         elif choice == "3":
             total_expenses(expenses)
-
         elif choice == "4":
             search_expense(expenses)
-
         elif choice == "5":
             monthly_summary(expenses)
-
         elif choice == "6":
             print("Thank you for using Expense Tracker!")
             break
-
         elif choice == "7":
             delete_expense(expenses)
-
         else:
             print("Invalid choice! Try again.")
 
