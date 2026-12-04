@@ -1,52 +1,62 @@
-# Hi, I'm Gopikrishna! 👋
+# 💰 Python Expense Tracker
 
-### Aspiring AI & Machine Learning Engineer | Python Developer
+A beginner-friendly **Expense Tracker application** developed using Python and JSON. It helps users manage daily expenses, calculate spending, search transactions, and view monthly summaries.
 
-🎓 B.Tech Student – Artificial Intelligence and Machine Learning
+## 🚀 Features
 
-I'm passionate about learning Python, Artificial Intelligence, Machine Learning, and building practical projects.
+- ➕ Add new expenses
+- 📋 View all expenses
+- 💵 Calculate total expenses
+- 🔍 Search expenses by name or category
+- 📅 Generate monthly expense summaries
+- 🗑️ Delete expenses
+- 💾 Store expense records using JSON
 
-## 🚀 About Me
+## 🛠️ Technologies Used
 
-- 🌱 Currently learning Artificial Intelligence and Machine Learning
-- 💻 Interested in Python Development
-- 🤖 Exploring Machine Learning and Data Science
-- 🔨 Building real-world Python projects
-- 🎯 Working towards becoming an AIML Engineer
+- Python
+- JSON
+- File Handling
+- Git & GitHub
 
-## 🛠️ Technical Skills
+## ▶️ How to Run
 
-- **Programming:** Python
-- **Core Concepts:** OOP, Data Structures
-- **Web Technologies:** HTML, CSS, JavaScript
-- **Tools:** Git, GitHub, VS Code
-- **Currently Learning:** Machine Learning, AI
+**Step 1:** Clone the repository.
 
-## 📂 My Projects
+```bash
+git clone https://github.com/Gopikrishna-137/Expense-Tracker.git
+```
 
-### 1. Python Expense Tracker
-A Python application to manage daily expenses.
+**Step 2:** Open the project folder.
 
-- Add and delete expenses
-- Search expenses
-- Calculate total spending
-- Monthly summaries
-- JSON data storage
+```bash
+cd Expense-Tracker
+```
 
-🔗 [View Expense Tracker](https://github.com/Gopikrishna-137/Expense-Tracker)
+**Step 3:** Run the application.
 
-## 📈 Current Goals
+```bash
+python main.py
+```
 
-- Improve Python programming skills
-- Learn Machine Learning
-- Build AI/ML projects
-- Practice problem-solving
-- Prepare for technical placements
+## 📁 Project Structure
 
-## 🌐 Connect With Me
+```text
+Expense-Tracker/
+│
+├── main.py
+├── README.md
+└── .gitignore
+```
 
-- GitHub: [Gopikrishna-137](https://github.com/Gopikrishna-137)
+## 👨‍💻 Developer
+
+**Gopikrishna**
+
+Aspiring AIML Engineer
+
+GitHub: [Gopikrishna-137](https://github.com/Gopikrishna-137)
 
 ---
 
-⭐ Thanks for visiting my profile!
+⭐ If you find this project useful, feel free to explore it!
