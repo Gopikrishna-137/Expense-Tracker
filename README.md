@@ -1,42 +1,62 @@
-# Python Expense Tracker
+# 💰 Python Expense Tracker
 
-A simple expense tracking application built using Python and JSON.
+A beginner-friendly **Expense Tracker application** developed using Python. It helps users manage daily expenses, calculate spending, search transactions, and view monthly summaries.
 
-## Features
-- Add expenses
-- View all expenses
-- Calculate total expenses
-- Search by name or category
-- Monthly expense summary
-- Delete expenses
-- Save data using JSON
+## 🚀 Features
 
-## Technologies Used
+- ➕ Add new expenses
+- 📋 View all expenses
+- 💵 Calculate total expenses
+- 🔍 Search expenses by name or category
+- 📅 Generate monthly expense summaries
+- 🗑️ Delete expenses
+- 💾 Store expense records using JSON
+
+## 🛠️ Technologies Used
+
 - Python
 - JSON
 - File Handling
+- Git & GitHub
 
-## How to Run
+## ▶️ How to Run
 
-1. Install Python.
-2. Download or clone this repository.
-3. Open the terminal.
-4. Run:
+**Step 1:** Clone the repository.
+
+```bash
+git clone https://github.com/Gopikrishna-137/Expense-Tracker.git
+```
+
+**Step 2:** Open the project folder.
+
+```bash
+cd Expense-Tracker
+```
+
+**Step 3:** Run the application.
 
 ```bash
 python main.py
 ```
 
-## Project Structure
+## 📁 Project Structure
 
 ```text
 Expense-Tracker/
+│
 ├── main.py
 ├── README.md
 └── .gitignore
 ```
 
-## Developer
-Gopikrishna
+## 👨‍💻 Developer
+
+**Gopikrishna**
 
 Aspiring AIML Engineer
+
+GitHub: [Gopikrishna-137](https://github.com/Gopikrishna-137)
+
+---
+
+⭐ If you find this project useful, feel free to explore it!
